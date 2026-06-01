@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso: Finance for Non-Financial Professionals | José Arcia</title>
+    <link rel="stylesheet" href="css/custom.css">
+    <script src="js/fun.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <a href="#" class="logo">Portafolio Financiero <span>| JAAJ</span></a>
+            <nav>
+                <a href="#curso">El Curso</a>
+                <a href="#evidencias">Evidencias</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-container">
+            <h1>Finanzas para profesionales no financieros</h1>
+            <p>Resumen interactivo, estructuración teórica y recopilación de evidencias de aprendizaje corporativo y valoración de empresas.</p>
+            <div class="author-badge">Por: José José Arcia Jaramillo</div>
+        </div>
+    </section>
+
+    <main id="curso">
+        <div class="tabs">
+            <button class="tab-btn active" onclick="openTab(event, 'mod1')">Módulo 1: Fundamentos</button>
+            <button class="tab-btn" onclick="openTab(event, 'mod2')">Módulo 2: Costos y Precios</button>
+            <button class="tab-btn" onclick="openTab(event, 'mod3')">Módulo 3: Análisis de Ratios</button>
+            <button class="tab-btn" onclick="openTab(event, 'mod4')">Módulo 4: Valoración</button>
+            <button class="tab-btn" onclick="openTab(event, 'evidencias-tab')">Mis Evidencias</button>
+        </div>
+
+        <!-- MODULO 1 -->
+        <div id="mod1" class="tab-content active">
+            <h2>Estructura de la Contabilidad y Estados Financieros</h2>
+            <p style="color: var(--text-light); margin-bottom: 1.5rem;">Introducción a las reglas del juego financiero y los principios GAAP.</p>
+            
+            <div class="grid-2">
+                <div class="card">
+                    <h3>La Ecuación Contable Fundamental</h3>
+                    <p>Todo el balance de una compañía se rige bajo la premisa de procedencia de los recursos:</p>
+                    <div class="formula-box">Activos = Pasivos + Patrimonio Neto</div>
+                    <ul>
+                        <li><strong>Activos:</strong> Lo que la empresa posee (bienes, caja, cuentas por cobrar).</li>
+                        <li><strong>Pasivos:</strong> Lo que la empresa debe a terceros (deudas, proveedores).</li>
+                        <li><strong>Patrimonio:</strong> Lo que pertenece a los accionistas (capital aportado, utilidades retenidas).</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>Los 4 Estados Financieros Básicos</h3>
+                    <ul>
+                        <li><strong>Balance General (Balance Sheet):</strong> Radiografía de la situación financiera a una fecha específica.</li>
+                        <li><strong>Estado de Resultados (Income Statement):</strong> Muestra la rentabilidad (Ingresos - Costos = Utilidad) durante un periodo.</li>
+                        <li><strong>Estado de Flujo de Caja (Cash Flow Statement):</strong> Movimiento neto de efectivo dividido en Operación, Inversión y Financiamiento.</li>
+                        <li><strong>Estado de Patrimonio de Accionistas:</strong> Cambios en las cuentas de capital y reservas.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- MODULO 2 -->
+        <div id="mod2" class="tab-content">
+            <h2>Métodos de Costeo y Análisis de Punto de Equilibrio</h2>
+            <p style="color: var(--text-light); margin-bottom: 1.5rem;">Cálculo de costos directos, indirectos y estrategias de asignación.</p>
+            
+            <div class="grid-2">
+                <div class="card">
+                    <h3>Clasificación de Costeo</h3>
+                    <ul>
+                        <li><strong>Costeo Directo (Direct Costing):</strong> Usa únicamente los costos directamente atribuibles al producto o servicio.</li>
+                        <li><strong>Costeo por Absorción (Absorption Costing):</strong> Incorpora costos directos y una porción de los costos indirectos de fabricación (Overhead).</li>
+                        <li><strong>Costeo Completo (Full Costing):</strong> Incluye costos directos, indirectos de fábrica y también gastos administrativos. Permite entender la contribución exacta al EBITDA.</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>Análisis de Punto de Equilibrio (Break-Even)</h3>
+                    <p>Fórmula clave para determinar las unidades mínimas a vender para no generar pérdidas:</p>
+                    <div class="formula-box">Punto de Equilibrio = Costos Fijos / Margen de Contribución</div>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem;"><em>Donde: Margen de Contribución = Precio de Venta - Costo Variable Unitario.</em></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- MODULO 3 -->
+        <div id="mod3" class="tab-content">
+            <h2>Ratios Financieros y el Sistema DuPont</h2>
+            <p style="color: var(--text-light); margin-bottom: 1.5rem;">Indicadores numéricos para medir liquidez, rotación, apalancamiento y rentabilidad.</p>
+            
+            <div class="grid-2">
+                <div class="card">
+                    <h3>Ratios de Liquidez y Rotación</h3>
+                    <ul>
+                        <li><strong>Working Capital Ratio:</strong> Activo Corriente / Pasivo Corriente (Suficiencia a corto plazo. Rango óptimo: 1.2 - 2.0).</li>
+                        <li><strong>Quick Ratio (Prueba Ácida):</strong> (Activo Corriente - Inventarios) / Pasivo Corriente.</li>
+                        <li><strong>Rotación de Inventario:</strong> Ventas / Inventario o Costo de Ventas / Inventario Promedio.</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>Pirámide de Análisis DuPont</h3>
+                    <p>Desglosa el Retorno sobre el Capital (ROE) en tres motores operativos fundamentales:</p>
+                    <div class="formula-box">ROE = Margen de Utilidad × Rotación de Activos × Multiplicador de Capital</div>
+                    <ul>
+                        <li><strong>Eficiencia Operativa:</strong> Medida por el Margen de Ganancia.</li>
+                        <li><strong>Eficiencia en Uso de Activos:</strong> Medida por la Rotación de Activos Totales.</li>
+                        <li><strong>Apalancamiento Financiero:</strong> Medido por el Multiplicador de Capital (Activos / Patrimonio).</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- MODULO 4 -->
+        <div id="mod4" class="tab-content">
+            <h2>Metodologías de Valoración de Empresas</h2>
+            <p style="color: var(--text-light); margin-bottom: 1.5rem;">Técnicas de mercado y proyecciones para estimar el valor corporativo de una firma.</p>
+            
+            <div class="grid-2">
+                <div class="card">
+                    <h3>1. Valoración por Mercado (Market Cap)</h3>
+                    <p>La forma más directa para empresas públicas listadas en bolsa:</p>
+                    <div class="formula-box">Capitalización = Precio por Acción × Acciones en Circulación</div>
+                </div>
+
+                <div class="card">
+                    <h3>2. Método de Múltiplos Comparables</h3>
+                    <p>Evalúa el valor comparando métricas clave con empresas del mismo sector industrial:</p>
+                    <ul>
+                        <li>Múltiplos de Ventas (Market Cap / Sales)</li>
+                        <li>Múltiplos de EBITDA (Enterprise Value / EBITDA)</li>
+                        <li>Ratio Precio-Ganancia (P/E Ratio)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB EVIDENCIAS -->
+        <div id="evidencias-tab" class="tab-content">
+            <h2>Evidencias de Trabajo Práctico</h2>
+            <p style="color: var(--text-light); margin-bottom: 1.5rem;">Registro visual de los casos de estudio, ejercicios prácticos resueltos en clase y análisis financiero.</p>
+            
+            <div class="evidence-grid">
+                <div class="evidence-card">
+                    <img class="evidence-img" src="img/evidencia1.png" alt="Captura Módulo 1 y 2">
+                    <div class="evidence-img-caption">Estructura de Balances y Ecuaciones Financieras</div>
+                    <div class="evidence-info">
+                        <h4>Evidencia 1: Introducción Teórica</h4>
+                        <p>Validación de cuentas de activos y pasivos corrientes analizados en las sesiones iniciales del programa.</p>
+                    </div>
+                </div>
+
+                <div class="evidence-card">
+                    <img class="evidence-img" src="img/evidencia2.png" alt="Captura Módulo 2 y 3">
+                    <div class="evidence-img-caption">Caso Práctico: Punto de Equilibrio Pizzas / Ratios</div>
+                    <div class="evidence-info">
+                        <h4>Evidencia 2: Ejercicios de Margen</h4>
+                        <p>Aplicación de fórmulas de margen de contribución y cálculo exacto de unidades requeridas en el taller de costos.</p>
+                    </div>
+                </div>
+
+                <div class="evidence-card">
+                    <img class="evidence-img" src="img/evidencia4.png" alt="Captura Módulo 3">
+                    <div class="evidence-img-caption">Módulo 3: Índices Financieros / DuPont</div>
+                    <div class="evidence-info">
+                        <h4>Evidencia 3: Análisis de Ratios y DuPont</h4>
+                        <p>Resumen de índices de liquidez, rotación y la pirámide de DuPont vista en el módulo 3.</p>
+                    </div>
+                </div>
+
+                <div class="evidence-card">
+                    <img class="evidence-img" src="img/evidencia3.png" alt="Captura Módulo 4">
+                    <div class="evidence-img-caption">Tabla Comparativa de Múltiplos de Valoración</div>
+                    <div class="evidence-info">
+                        <h4>Evidencia 4: Múltiplos y Tasas</h4>
+                        <p>Cálculo de promedios de la industria utilizando múltiplos de ventas, EBITDA y P/E para estimar el valor de la Empresa A.</p>
+                    </div>
+                </div>
+
+                <div class="evidence-card">
+                    <img class="evidence-img" src="img/evidencia5.png" alt="Presentador explicando tasas de descuento">
+                    <div class="evidence-img-caption">Presentador explicando tasas de descuento</div>
+                    <div class="evidence-info">
+                        <h4>Evidencia 5: Clase con Presentador</h4>
+                        <p>Captura del instructor hablando durante el video del módulo que explica tasas de descuento y conceptos financieros clave.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Diseñado de forma limpia y funcional para fines académicos.</p>
+        <p style="margin-top: 0.5rem; font-weight: 600; color: var(--primary);">Estudiante: José José Arcia Jaramillo</p>
+    </footer>
+
+
+</body>
+</html>
